@@ -2,7 +2,7 @@
 
 # Módulo 02 — Fundamentos de Linux para Cibersegurança
 
-> **Status:** Em andamento
+> **Status:** Concluído
 
 ## Objetivo
 
