@@ -25,7 +25,7 @@ Desenvolver uma base sólida e prática nos principais pilares da ciberseguranç
 | # | Módulo / Atividade | Foco Principal | Status | Material |
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Fundamentos de IA e Agentes | LLMs, Copilotos, Agentes de IA e trilha de 30 dias para SOC | Concluído | [Acessar módulo](./modulos/01-fundamentos-ia-e-agentes/README.md) |
-| 02 | Fundamentos de Linux | Terminal, permissões, usuários, processos, logs e rede | Em preparação | [Acessar módulo](./modulos/02-linux/README.md) |
+| 02 | Fundamentos de Linux | Terminal, permissões, usuários, processos, logs e rede | Em andamento | [Acessar módulo](./modulos/02-linux/README.md) |
 
 ## Ferramentas e Tecnologias
 
