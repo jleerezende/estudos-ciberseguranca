@@ -26,6 +26,7 @@ Desenvolver uma base sólida e prática nos principais pilares da ciberseguranç
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Fundamentos de IA e Agentes | LLMs, Copilotos, Agentes de IA e trilha de 30 dias para SOC | Concluído | [Acessar módulo](./modulos/01-fundamentos-ia-e-agentes/README.md) |
 | 02 | Fundamentos de Linux | Terminal, permissões, usuários, processos, logs e rede | Em andamento | [Acessar módulo](./modulos/02-linux/README.md) |
+| 03 | Pentest (Enumeração e Força Bruta) | Nmap, SMB, Medusa e detecção de força bruta para SOC | Concluído | [Acessar módulo](./modulos/03-pentest/README.md) |
 
 ## Ferramentas e Tecnologias
 
@@ -44,10 +45,13 @@ Desenvolver uma base sólida e prática nos principais pilares da ciberseguranç
     ├── 01-fundamentos-ia-e-agentes/
     │   ├── README.md                  # Atividade 01 documentada em Markdown
     │   └── assets/                    # Evidências da atividade
-    └── 02-linux/
-        ├── README.md                  # Estrutura inicial do módulo de Linux
-        ├── assets/                    # Evidências e capturas de tela do módulo
-        └── scripts/                   # Scripts Shell/estudos do módulo
+    ├── 02-linux/
+    │   ├── README.md                  # Estrutura inicial do módulo de Linux
+    │   ├── assets/                    # Evidências e capturas de tela do módulo
+    │   └── scripts/                   # Scripts Shell/estudos do módulo
+    └── 03-pentest/
+        ├── README.md                  # Enumeração, SMB e força bruta com Medusa
+        └── assets/                    # Evidências e capturas de tela do módulo
 ```
 
 Para registrar novas entregas seguindo o mesmo padrão, utilize o [template de atividade](./docs/template-atividade.md).
